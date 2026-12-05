@@ -143,7 +143,7 @@ document.addEventListener("DOMContentLoaded", () => {
       "Reuse the strongest pattern in a fresh piece of content.";
   } else {
     recommendation.textContent =
-      "Publish consistently so Ghost can learn what works.";
+      "Publish consistently so Dot can learn what works.";
   }
 
   // Next move
